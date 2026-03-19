@@ -118,7 +118,11 @@ CensoIP Mobile (Android / iOS)
 
 ### Screenshots
 
-> Coming soon.
+<p align="center">
+  <img src="public/dashboard.png" alt="dashboard"/>
+  <img src="public/map.png" alt="map"/>
+  <img src="public/main_window.png" alt="PyQt6"/>
+</p>
 
 ---
 
@@ -231,7 +235,11 @@ CensoIP Mobile (Android / iOS)
 
 ### Capturas de Tela
 
-> Em breve.
+<p align="center">
+  <img src="public/dashboard.png" alt="dashboard"/>
+  <img src="public/map.png" alt="map"/>
+  <img src="public/main_window.png" alt="PyQt6"/>
+</p>
 
 ---
 
